@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+**/.DS_Store
+
+# Local backups / trash
+.trash/
+
+# Tool artifacts
+.playwright-mcp/
+
+# Large local session-history archive (636MB) — not source
+next-nest-monorepo-claude-history/
